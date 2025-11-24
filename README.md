@@ -1,0 +1,2 @@
+# crud_beta_1_0
+CRUD_PAGINA_DE_NOTICIAS_DE_LA_UAI
